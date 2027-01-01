@@ -2,7 +2,7 @@ FROM ghcr.io/getzola/zola:v0.23.6 AS builder
 
 COPY . /project
 WORKDIR /project
-RUN ["/bin/zola", "build"]
+RUN ["/zola", "build"]
 
 FROM ghcr.io/static-web-server/static-web-server:3.0.0-beta.1-alpine AS server
 
