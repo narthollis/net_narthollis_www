@@ -42,6 +42,8 @@ last_page = "Last Page"
 skin = "lavender"
 favicon_emoji = "👾"
 
+stylesheets = ["custom.css"]
+
 base_canonical_url = "https://narthollis.net/"
 
 compact_tags = true

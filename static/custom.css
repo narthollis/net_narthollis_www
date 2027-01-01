@@ -1,0 +1,22 @@
+/* tabi only styles <p> in post summaries, so list items fall back to the larger,
+   heavier body text. Match them to the theme's `.description p` rule. */
+.bloglist-content .description li {
+    color: var(--text-color);
+    font-weight: 250;
+    font-size: 0.9rem;
+    line-height: 1.5rem;
+}
+
+/* Use the skin's accent colour for headings within post content, to break up the text. */
+article .body :is(h1, h2, h3, h4, h5, h6) {
+    color: var(--primary-color);
+}
+
+/* The theme leaves little room above headings; add some so each sits with its own section. */
+article .body h2 {
+    margin-top: 2.5rem;
+}
+
+article .body h3 {
+    margin-top: 1.75rem;
+}
