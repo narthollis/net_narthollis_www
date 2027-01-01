@@ -2,5 +2,16 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "git-submodules": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "description": "tabi releases track zola's breaking changes, so update them together",
+      "groupName": "zola and tabi",
+      "matchDepNames": ["ghcr.io/getzola/zola", "themes/tabi"],
+      "separateMajorMinor": false
+    }
   ]
 }
