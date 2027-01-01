@@ -5,7 +5,7 @@ weight = 10
 template = "page.html"
 
 [taxonomies]
-tags = ["kubernetes", "argocd", "lemon"]
+tags = ["kubernetes", "rust"]
 
 #[extra]
 #remote_image = "https://raw.githubusercontent.com/argoproj/argo-cd/refs/heads/master/docs/assets/argo.png"
